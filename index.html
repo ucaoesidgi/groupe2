@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Carte de contact de l'UCAO-UUT Togo à Lomé.">
+  <title>UCAO-UUT Togo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card" aria-labelledby="title">
+    <span class="badge">Contact officiel</span>
+    <h1 id="title">UCAO-UUT Togo</h1>
+    <p class="sub">Université Catholique de l'Afrique de l'Ouest • Lomé, Togo</p>
+
+    <dl class="info-list">
+      <div class="info-row">
+        <dt>Tél</dt>
+        <dd><a href="tel:+22896803167">+228 96 80 31 67</a></dd>
+      </div>
+      <div class="info-row">
+        <dt>Mail</dt>
+        <dd><a href="mailto:contact@ucao-uut.tg" id="emailLink">contact@ucao-uut.tg</a></dd>
+      </div>
+      <div class="info-row">
+        <dt>Site</dt>
+        <dd>
+          <a href="https://ucao-uut.tg" target="_blank" rel="noopener noreferrer">
+            ucao-uut.tg
+          </a>
+        </dd>
+      </div>
+    </dl>
+
+    <div class="btns" role="group" aria-label="Actions rapides">
+      <a class="btn btn--primary" href="tel:+22896803167">Appeler</a>
+      <a class="btn btn--secondary" href="mailto:contact@ucao-uut.tg">Mail</a>
+      <button id="copyBtn" class="btn btn--ghost" type="button">Copier mail</button>
+    </div>
+
+    <p id="statusMsg" class="sr-only" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
